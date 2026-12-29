@@ -300,4 +300,11 @@ if(hot?.ready)hot.ready(start);else start(hot?.data);
 })();
 }
 </script>
+<!-- GoatCounter visit counting (live site only, image request, no outside code) -->
+<script>
+if (location.hostname.endsWith(".github.io")) {
+  let skip = false; try { skip = localStorage.getItem("skipgc") === "t"; } catch (e) {}
+  if (!skip) new Image().src = "https://avtamo.goatcounter.com/count?p=" + encodeURIComponent("/gibush-tzanhanim") + "&rnd=" + Math.random().toString(36).slice(2);
+}
+</script>
 </body></html>
